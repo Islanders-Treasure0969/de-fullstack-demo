@@ -26,7 +26,7 @@ services:
       retries: 10
 
   apicurio:
-    image: apicurio/apicurio-registry:3.4.0@sha256:fa2fbfa12a5ab05d76366b91081e50824effb592894487a78c60e454da6533b4
+    image: apicurio/apicurio-registry:3.4.1@sha256:b60915d376d026340cb677286017e4f1df9351a3e4f95acbe63e0d43ab7dd962
     depends_on:
       kafka:
         condition: service_healthy
